@@ -1,0 +1,447 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-01-27T07:53:25.084854Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:Patient-cdp86",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "cdp86",
+        "meta": {
+          "profile": [
+            "DIPSPatient",
+            "NoBasisPatient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "temp",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.3",
+            "value": "22468281686"
+          },
+          {
+            "system": "http://dips.no/fhir/namingsystem/dips-patientid",
+            "value": "86"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "User2519, Test2519",
+            "family": "User2519",
+            "given": [
+              "Test2519"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1982-06-22",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "use": "home",
+            "line": [
+              "Mystery Road 2519"
+            ],
+            "city": "Bodø",
+            "district": "Bodø",
+            "state": "18",
+            "postalCode": "8008",
+            "country": "Norge"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-aks1",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "aks1",
+        "name": "Testsykehuset Hf",
+        "active": true
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:PractitionerRole-agb1000043",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "id": "agb1000043",
+        "organization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "code": [
+          {
+            "text": "Lege"
+          }
+        ],
+        "contained": [
+          {
+            "resourceType": "Practitioner",
+            "id": "pr1",
+            "name": [
+              {
+                "family": "KIRURG",
+                "given": [
+                  "KJELL"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:PractitionerRole-agb38",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "id": "agb38",
+        "organization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "code": [
+          {
+            "text": "Sykepleier"
+          }
+        ],
+        "contained": [
+          {
+            "resourceType": "Practitioner",
+            "id": "pr2",
+            "name": [
+              {
+                "family": "FLODE",
+                "given": [
+                  "HARALD"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ServiceRequest-sr1",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "sr1",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb1000043"
+        },
+        "occurrenceDateTime": "2025-12-28T07:53:49Z",
+        "code": {
+          "text": "Henvisning revmatologisk vurdering"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:Organization-aks1"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:EpisodeOfCare-ep1",
+      "resource": {
+        "resourceType": "EpisodeOfCare",
+        "id": "ep1",
+        "status": "active",
+        "patient": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "period": {
+          "start": "2025-12-28T07:53:49Z"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Encounter-enc1",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc1",
+        "status": "finished",
+        "class": {
+          "code": "AMB"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "episodeOfCare": [
+          {
+            "reference": "urn:uuid:EpisodeOfCare-ep1"
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb1000043"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-01-07T07:53:53Z",
+          "end": "2026-01-07T09:00:00Z"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Condition-cond1",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond1",
+        "clinicalStatus": {
+          "text": "active"
+        },
+        "verificationStatus": {
+          "text": "confirmed"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "M79.7",
+              "display": "Fibromyalgi"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "onsetDateTime": "2026-01-07T07:53:53Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs1",
+        "status": "final",
+        "code": {
+          "text": "Blodtrykk"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "valueString": "130/85"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs2",
+        "status": "final",
+        "code": {
+          "text": "Puls"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "valueQuantity": {
+          "value": 78,
+          "unit": "bpm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs3",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs3",
+        "status": "final",
+        "code": {
+          "text": "Smerteskår"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "valueInteger": 7
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc1",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc1",
+        "status": "completed",
+        "code": {
+          "text": "Klinisk undersøkelse"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "performedDateTime": "2026-01-07T08:00:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc2",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc2",
+        "status": "completed",
+        "code": {
+          "text": "Pasientopplæring"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "performedDateTime": "2026-01-07T08:30:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc3",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc3",
+        "status": "completed",
+        "code": {
+          "text": "Fysisk aktivitetsråd"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        },
+        "performedDateTime": "2026-01-07T08:45:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-med1",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med1",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Paracetamol"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-med2",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med2",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Ibuprofen"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-med3",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med3",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Amitriptylin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-med4",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med4",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Duloksetin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-med5",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "med5",
+        "status": "active",
+        "intent": "order",
+        "medicationCodeableConcept": {
+          "text": "Vitamin D"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-doc1",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "doc1",
+        "status": "current",
+        "type": {
+          "text": "Poliklinisk notat"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp86"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc1"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "patient-001",
+        "name": [{"family": "Johnson", "given": ["Emily"]}],
+        "birthDate": "1985-03-15"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "EpisodeOfCare",
+        "id": "episode-cardiac",
+        "status": "active",
+        "type": [{"text": "Cardiac Care"}],
+        "patient": {"reference": "Patient/patient-001"},
+        "managingOrganization": {"reference": "Organization/hospital-main"},
+        "careManager": {"reference": "Practitioner/dr-williams"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "dr-williams",
+        "name": [{"family": "Williams", "given": ["Sarah"], "prefix": ["Dr."]}],
+        "qualification": [{"code": {"text": "Cardiologist"}}]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "dr-chen",
+        "name": [{"family": "Chen", "given": ["Michael"], "prefix": ["Dr."]}],
+        "qualification": [{"code": {"text": "Internal Medicine"}}]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "hospital-main",
+        "name": "City General Hospital",
+        "type": [{"text": "Hospital"}]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Location",
+        "id": "ward-cardiology",
+        "name": "Cardiology Ward - 3rd Floor",
+        "managingOrganization": {"reference": "Organization/hospital-main"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Location",
+        "id": "ward-icu",
+        "name": "Intensive Care Unit",
+        "managingOrganization": {"reference": "Organization/hospital-main"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "sr-external-cardiology",
+        "status": "active",
+        "intent": "order",
+        "code": {"text": "Cardiology Consultation"},
+        "subject": {"reference": "Patient/patient-001"},
+        "requester": {"reference": "Practitioner/dr-chen"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-admission",
+        "status": "finished",
+        "class": {"code": "IMP", "display": "Inpatient"},
+        "type": [{"text": "Hospital Admission"}],
+        "subject": {"reference": "Patient/patient-001"},
+        "episodeOfCare": [{"reference": "EpisodeOfCare/episode-cardiac"}],
+        "participant": [{"individual": {"reference": "Practitioner/dr-chen"}}],
+        "location": [{"location": {"reference": "Location/ward-cardiology"}}],
+        "period": {"start": "2026-01-20T08:00:00Z", "end": "2026-01-22T10:00:00Z"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-bp-admission",
+        "status": "final",
+        "code": {"text": "Blood Pressure"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"},
+        "valueString": "145/92 mmHg"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-hr-admission",
+        "status": "final",
+        "code": {"text": "Heart Rate"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"},
+        "valueString": "88 bpm"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-troponin",
+        "status": "final",
+        "code": {"text": "Troponin I"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"},
+        "valueString": "0.8 ng/mL"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "report-admission-labs",
+        "status": "final",
+        "code": {"text": "Admission Laboratory Panel"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"},
+        "result": [
+          {"reference": "Observation/obs-bp-admission"},
+          {"reference": "Observation/obs-hr-admission"},
+          {"reference": "Observation/obs-troponin"}
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-ecg-admission",
+        "status": "completed",
+        "code": {"text": "12-Lead ECG"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"},
+        "performedDateTime": "2026-01-20T09:30:00Z"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-aspirin",
+        "code": {"text": "Aspirin 81mg"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "medreq-aspirin-admission",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {"reference": "Medication/med-aspirin"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-metoprolol",
+        "code": {"text": "Metoprolol 25mg"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "medreq-metoprolol",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {"reference": "Medication/med-metoprolol"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-admission"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-cardiology-consult",
+        "status": "finished",
+        "class": {"code": "AMB", "display": "Ambulatory"},
+        "type": [{"text": "Cardiology Consultation"}],
+        "subject": {"reference": "Patient/patient-001"},
+        "episodeOfCare": [{"reference": "EpisodeOfCare/episode-cardiac"}],
+        "participant": [{"individual": {"reference": "Practitioner/dr-williams"}}],
+        "location": [{"location": {"reference": "Location/ward-cardiology"}}],
+        "period": {"start": "2026-01-21T14:00:00Z", "end": "2026-01-21T15:30:00Z"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-echo-consult",
+        "status": "completed",
+        "code": {"text": "Echocardiogram"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-cardiology-consult"},
+        "performedDateTime": "2026-01-21T14:30:00Z"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-ejection-fraction",
+        "status": "final",
+        "code": {"text": "Left Ventricular Ejection Fraction"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-cardiology-consult"},
+        "valueString": "45%"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "report-echo",
+        "status": "final",
+        "code": {"text": "Echocardiogram Report"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-cardiology-consult"},
+        "result": [{"reference": "Observation/obs-ejection-fraction"}]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-icu-transfer",
+        "status": "finished",
+        "class": {"code": "IMP", "display": "Inpatient"},
+        "type": [{"text": "ICU Transfer"}],
+        "subject": {"reference": "Patient/patient-001"},
+        "episodeOfCare": [{"reference": "EpisodeOfCare/episode-cardiac"}],
+        "participant": [
+          {"individual": {"reference": "Practitioner/dr-williams"}},
+          {"individual": {"reference": "Practitioner/dr-chen"}}
+        ],
+        "location": [{"location": {"reference": "Location/ward-icu"}}],
+        "period": {"start": "2026-01-22T02:00:00Z", "end": "2026-01-24T08:00:00Z"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-bp-icu-1",
+        "status": "final",
+        "code": {"text": "Blood Pressure"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-icu-transfer"},
+        "effectiveDateTime": "2026-01-22T06:00:00Z",
+        "valueString": "135/85 mmHg"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-bp-icu-2",
+        "status": "final",
+        "code": {"text": "Blood Pressure"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-icu-transfer"},
+        "effectiveDateTime": "2026-01-22T12:00:00Z",
+        "valueString": "128/82 mmHg"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-o2sat-icu",
+        "status": "final",
+        "code": {"text": "Oxygen Saturation"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-icu-transfer"},
+        "valueString": "97%"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-heparin",
+        "code": {"text": "Heparin IV"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "MedicationAdministration",
+        "id": "medadmin-heparin-1",
+        "status": "completed",
+        "medicationReference": {"reference": "Medication/med-heparin"},
+        "subject": {"reference": "Patient/patient-001"},
+        "context": {"reference": "Encounter/enc-icu-transfer"},
+        "effectiveDateTime": "2026-01-22T03:00:00Z"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-angiography",
+        "status": "completed",
+        "code": {"text": "Coronary Angiography"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-icu-transfer"},
+        "performedDateTime": "2026-01-23T10:00:00Z"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Specimen",
+        "id": "spec-blood-icu",
+        "type": {"text": "Blood Sample"},
+        "subject": {"reference": "Patient/patient-001"},
+        "collection": {"collectedDateTime": "2026-01-22T04:00:00Z"}
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "report-icu-monitoring",
+        "status": "final",
+        "code": {"text": "ICU Monitoring Report"},
+        "subject": {"reference": "Patient/patient-001"},
+        "encounter": {"reference": "Encounter/enc-icu-transfer"},
+        "specimen": [{"reference": "Specimen/spec-blood-icu"}],
+        "result": [
+          {"reference": "Observation/obs-bp-icu-1"},
+          {"reference": "Observation/obs-bp-icu-2"},
+          {"reference": "Observation/obs-o2sat-icu"}
+        ]
+      }
+    }
+  ]
+}

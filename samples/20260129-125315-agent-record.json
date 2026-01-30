@@ -1,0 +1,4079 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-01-29T12:47:41.439179Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:Patient-cdp75",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "cdp75",
+        "meta": {
+          "profile": [
+            "DIPSPatient",
+            "NoBasisPatient"
+          ]
+        },
+        "identifier": [
+          {
+            "use": "temp",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.3",
+            "value": "26423678922"
+          },
+          {
+            "system": "http://dips.no/fhir/namingsystem/dips-patientid",
+            "value": "75"
+          }
+        ],
+        "active": true,
+        "name": [
+          {
+            "use": "official",
+            "text": "User2674, Test2674",
+            "family": "User2674",
+            "given": [
+              "Test2674"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1936-02-26",
+        "deceasedBoolean": false,
+        "address": [
+          {
+            "extension": [
+              {
+                "extension": [
+                  {
+                    "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPatientMunicipality",
+                    "valueCoding": {
+                      "system": "urn:oid:2.16.578.1.12.4.1.1.3402",
+                      "code": "1439",
+                      "display": "Vågsøy"
+                    }
+                  }
+                ],
+                "url": "http://hl7.no/fhir/StructureDefinition/no-basis-propertyinformation"
+              },
+              {
+                "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPatientStateName",
+                "valueString": "SOGN OG FJORDANE"
+              },
+              {
+                "url": "http://hl7.no/fhir/StructureDefinition/no-basis-address-official",
+                "valueBoolean": false
+              }
+            ],
+            "use": "home",
+            "line": [
+              "Mystery Road 2674"
+            ],
+            "city": "Gjerdrum",
+            "district": "Vågsøy",
+            "_district": {
+              "extension": [
+                {
+                  "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPatientMunicipality",
+                  "valueCoding": {
+                    "system": "urn:oid:2.16.578.1.12.4.1.1.3402",
+                    "code": "1439",
+                    "display": "Vågsøy"
+                  }
+                }
+              ]
+            },
+            "state": "14",
+            "postalCode": "2022",
+            "country": "Norge"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-aks1000155",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "aks1000155",
+        "meta": {
+          "profile": [
+            "DIPSOrganization",
+            "NoBasisOrganization"
+          ],
+          "security": [
+            {
+              "system": "http://dips.no/fhir/InternalSecurityAccess",
+              "code": "A",
+              "display": "ALL"
+            }
+          ],
+          "tag": [
+            {
+              "system": "http://dips.no/fhir/namingsystem/organizationsource",
+              "code": "organization"
+            }
+          ]
+        },
+        "text": {
+          "div": "<table><tr><td>Name</td><td>Hamarøy Legekontor</td></tr><tr><td>Address</td><td><table><tr><td><table><tr><td>Type</td><td>Physical</td></tr><tr><td>Line</td><td><table><tr><td>LEGEVEIEN 4 OPPEID</td></tr></table></td></tr><tr><td>City</td><td>HAMARØY</td></tr><tr><td>PostalCode</td><td>8294</td></tr></table></td></tr></table></td></tr><tr><td>Id</td><td>aks1000155</td></tr></table>"
+        },
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.70.1",
+            "value": "1000155"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "456790"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "urn:oid:2.16.578.1.12.4.1.1.8628"
+              },
+              {
+                "extension": [
+                  {
+                    "url": "http://DIPS.no/fhir/StructureDefinition/R4/OrganizationTypeCodeId",
+                    "valueIdentifier": {
+                      "use": "official",
+                      "system": "http://dips.no/fhir/namingsystem/dips-organizationtypecodeid",
+                      "value": "100305"
+                    }
+                  }
+                ],
+                "system": "http://dips.no/fhir/namingsystem/dips-organizationtype",
+                "display": "Legekontor/Legesenter"
+              }
+            ],
+            "text": "Legekontor/Legesenter"
+          }
+        ],
+        "name": "Hamarøy Legekontor",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "75567891",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "extension": [
+              {
+                "url": "http://DIPS.no/fhir/StructureDefinition/R4/Organization-addressId",
+                "valueIdentifier": {
+                  "use": "official",
+                  "system": "http://dips.no/fhir/namingsystem/dips-addressid",
+                  "value": "2009226"
+                }
+              },
+              {
+                "url": "http://hl7.no/fhir/StructureDefinition/R4/no-basis-propertyinformation",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.578.1.12.4.1.1.3402",
+                  "code": "1849",
+                  "display": "HAMARØY"
+                }
+              }
+            ],
+            "use": "work",
+            "type": "physical",
+            "line": [
+              "LEGEVEIEN 4 OPPEID"
+            ],
+            "city": "HAMARØY",
+            "district": "HAMARØY",
+            "state": "NORDLAND FYLKESKOMMUNE",
+            "postalCode": "8294"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-aks1",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "aks1",
+        "meta": {
+          "profile": [
+            "DIPSOrganization",
+            "NoBasisOrganization"
+          ],
+          "security": [
+            {
+              "system": "http://dips.no/fhir/InternalSecurityAccess",
+              "code": "A",
+              "display": "ALL"
+            }
+          ],
+          "tag": [
+            {
+              "system": "http://dips.no/fhir/namingsystem/organizationsource",
+              "code": "organization"
+            }
+          ]
+        },
+        "text": {
+          "div": "<table><tr><td>Name</td><td>Testsykehuset Hf</td></tr><tr><td>Address</td><td><table><tr><td><table><tr><td>Type</td><td>Physical</td></tr><tr><td>Line</td><td><table><tr><td>Testveien 10</td></tr></table></td></tr><tr><td>City</td><td>Bodø</td></tr><tr><td>PostalCode</td><td>8015</td></tr></table></td></tr><tr><td><table><tr><td>Type</td><td>Postal</td></tr><tr><td>Line</td><td><table><tr><td>Legeveien 22</td></tr></table></td></tr><tr><td>City</td><td>Bodø</td></tr><tr><td>PostalCode</td><td>8009</td></tr></table></td></tr></table></td></tr><tr><td>Id</td><td>aks1</td></tr></table>"
+        },
+        "extension": [
+          {
+            "url": "http://DIPS.no/fhir/StructureDefinition/R4/Organization-bankAccountNumber1",
+            "valueString": "1 234 567001"
+          },
+          {
+            "url": "http://DIPS.no/fhir/StructureDefinition/R4/Organization-bankAccountNumber2",
+            "valueString": "1234567"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.70.1",
+            "value": "1"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948139"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.2",
+            "value": "79744"
+          }
+        ],
+        "active": true,
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "urn:oid:2.16.578.1.12.4.1.1.8628",
+                "code": "2",
+                "display": "HF|Helseforetak"
+              },
+              {
+                "extension": [
+                  {
+                    "url": "http://DIPS.no/fhir/StructureDefinition/R4/OrganizationTypeCodeId",
+                    "valueIdentifier": {
+                      "use": "official",
+                      "system": "http://dips.no/fhir/namingsystem/dips-organizationtypecodeid",
+                      "value": "100310"
+                    }
+                  }
+                ],
+                "system": "http://dips.no/fhir/namingsystem/dips-organizationtype",
+                "display": "Helseforetak"
+              }
+            ],
+            "text": "Helseforetak"
+          }
+        ],
+        "name": "Testsykehuset Hf",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "75505000",
+            "use": "work"
+          }
+        ],
+        "address": [
+          {
+            "extension": [
+              {
+                "url": "http://DIPS.no/fhir/StructureDefinition/R4/Organization-addressId",
+                "valueIdentifier": {
+                  "use": "official",
+                  "system": "http://dips.no/fhir/namingsystem/dips-addressid",
+                  "value": "1"
+                }
+              },
+              {
+                "url": "http://hl7.no/fhir/StructureDefinition/R4/no-basis-propertyinformation",
+                "valueCoding": {
+                  "system": "urn:oid:2.16.578.1.12.4.1.1.3402",
+                  "code": "1804",
+                  "display": "BODØ"
+                }
+              }
+            ],
+            "use": "work",
+            "type": "physical",
+            "line": [
+              "Testveien 10"
+            ],
+            "city": "Bodø",
+            "district": "BODØ",
+            "state": "NORDLAND FYLKESKOMMUNE",
+            "postalCode": "8015"
+          },
+          {
+            "extension": [
+              {
+                "url": "http://DIPS.no/fhir/StructureDefinition/R4/Organization-addressId",
+                "valueIdentifier": {
+                  "use": "official",
+                  "system": "http://dips.no/fhir/namingsystem/dips-addressid",
+                  "value": "2"
+                }
+              }
+            ],
+            "use": "billing",
+            "type": "postal",
+            "line": [
+              "Legeveien 22"
+            ],
+            "city": "Bodø",
+            "postalCode": "8009"
+          }
+        ],
+        "partOf": {
+          "reference": "urn:uuid:Organization-aks1000004",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948100"
+          },
+          "display": "Helse Nord"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:PractitionerRole-agb85",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "id": "agb85",
+        "meta": {
+          "lastUpdated": "2011-06-29T15:25:05+02:00",
+          "profile": [
+            "DIPSPractitionerRole",
+            "NoBasisPractitionerRole"
+          ],
+          "tag": [
+            {
+              "system": "http://dips.no/fhir/namingsystem/practitionerrolesource",
+              "code": "practitionerRole"
+            }
+          ]
+        },
+        "contained": [
+          {
+            "resourceType": "Practitioner",
+            "identifier": [
+              {
+                "use": "official",
+                "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+                "value": "12163333"
+              }
+            ],
+            "name": [
+              {
+                "family": "ASSLEGE (TESTPLAN FOR BAS)",
+                "given": [
+                  "BERIT"
+                ]
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthCarePartyType",
+            "valueString": "Person"
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationType",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "ARBFLYT",
+                        "display": "Dokument til signering i DIPS Arbeidsflyt"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110700"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "EP",
+                  "display": "Epikrise"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "RTGXML",
+                        "display": "KITH XML 1.2  Svarmelding (EDI Broker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110701"
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleIsPaperCopy",
+                      "valueDecimal": 1
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTG",
+                  "display": "Røntgensvar"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLMSBRO",
+                        "display": "KITH XML (MessageBroker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "224536"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTGHV",
+                  "display": "Røntgenhenvisning"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLKITHHV",
+                        "display": "KITH Henvisning XML versjon 1.0"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "262135"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "HENV",
+                  "display": "Henvisning"
+                }
+              ]
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthcarePartyDepartment",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afa25",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:1.3.6.1.4.1.9038.70.3",
+                "value": "25"
+              }
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHospital",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afm1",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+                "value": "970948139"
+              }
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHcpRoleName",
+            "valueString": "Assistentlege"
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51",
+            "value": "TDASS2"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51.1",
+            "value": "85"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12163333"
+          }
+        ],
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:Practitioner-stf173",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12163333"
+          }
+        },
+        "organization": {
+          "reference": "urn:uuid:Organization-aks1",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948139"
+          },
+          "display": "Testsykehuset Hf"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "urn:oid:1.3.6.1.4.1.9038.52.1012",
+                "code": "1"
+              },
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
+                "code": "1",
+                "display": "Doctor"
+              }
+            ],
+            "text": "Ass. Lege (Lege I Utd.Stilling)"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "75505000",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:PractitionerRole-agb63",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "id": "agb63",
+        "meta": {
+          "lastUpdated": "2004-10-11T17:49:13+02:00",
+          "profile": [
+            "DIPSPractitionerRole",
+            "NoBasisPractitionerRole"
+          ],
+          "tag": [
+            {
+              "system": "http://dips.no/fhir/namingsystem/practitionerrolesource",
+              "code": "practitionerRole"
+            }
+          ]
+        },
+        "contained": [
+          {
+            "resourceType": "Practitioner",
+            "name": [
+              {
+                "family": "SYKEPLEIER (TESTPLAN BEHANDLINGSPLAN)",
+                "given": [
+                  "JONAS"
+                ]
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthCarePartyType",
+            "valueString": "Person"
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationType",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "ARBFLYT",
+                        "display": "Dokument til signering i DIPS Arbeidsflyt"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110700"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "EP",
+                  "display": "Epikrise"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "RTGXML",
+                        "display": "KITH XML 1.2  Svarmelding (EDI Broker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110701"
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleIsPaperCopy",
+                      "valueDecimal": 1
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTG",
+                  "display": "Røntgensvar"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLMSBRO",
+                        "display": "KITH XML (MessageBroker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "224536"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTGHV",
+                  "display": "Røntgenhenvisning"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLKITHHV",
+                        "display": "KITH Henvisning XML versjon 1.0"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "262135"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "HENV",
+                  "display": "Henvisning"
+                }
+              ]
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthcarePartyDepartment",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afa22",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:1.3.6.1.4.1.9038.70.3",
+                "value": "22"
+              }
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHospital",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afm1",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+                "value": "970948139"
+              }
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51",
+            "value": "TDSYK1"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51.1",
+            "value": "63"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": ""
+          }
+        ],
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:Practitioner-stf140",
+          "identifier": {
+            "use": "official",
+            "system": "http://dips.no/fhir/namingsystem/dips-personid",
+            "value": "140"
+          }
+        },
+        "organization": {
+          "reference": "urn:uuid:Organization-aks1",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948139"
+          },
+          "display": "Testsykehuset Hf"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "urn:oid:1.3.6.1.4.1.9038.52.1012",
+                "code": "2"
+              },
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
+                "code": "2",
+                "display": "Nurse"
+              }
+            ],
+            "text": "Sykepleier"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "75505000",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:PractitionerRole-agb42",
+      "resource": {
+        "resourceType": "PractitionerRole",
+        "id": "agb42",
+        "meta": {
+          "lastUpdated": "2025-04-16T10:23:19+02:00",
+          "profile": [
+            "DIPSPractitionerRole",
+            "NoBasisPractitionerRole"
+          ],
+          "tag": [
+            {
+              "system": "http://dips.no/fhir/namingsystem/practitionerrolesource",
+              "code": "practitionerRole"
+            }
+          ]
+        },
+        "contained": [
+          {
+            "resourceType": "Practitioner",
+            "identifier": [
+              {
+                "use": "official",
+                "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+                "value": "12525651"
+              }
+            ],
+            "name": [
+              {
+                "family": "USER2534",
+                "given": [
+                  "TEST2534"
+                ]
+              }
+            ]
+          }
+        ],
+        "extension": [
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthCarePartyType",
+            "valueString": "Person"
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationType",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "ARBFLYT",
+                        "display": "Dokument til signering i DIPS Arbeidsflyt"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110700"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "EP",
+                  "display": "Epikrise"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "RTGXML",
+                        "display": "KITH XML 1.2  Svarmelding (EDI Broker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "110701"
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleIsPaperCopy",
+                      "valueDecimal": 1
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTG",
+                  "display": "Røntgensvar"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLMSBRO",
+                        "display": "KITH XML (MessageBroker)"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "224536"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "RTGHV",
+                  "display": "Røntgenhenvisning"
+                },
+                {
+                  "extension": [
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationProtocol",
+                      "valueCoding": {
+                        "system": "http://dips.no/fhir/namingsystem/communication-protocol",
+                        "code": "XMLKITHHV",
+                        "display": "KITH Henvisning XML versjon 1.0"
+                      }
+                    },
+                    {
+                      "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleCommunicationTypeId",
+                      "valueString": "262135"
+                    }
+                  ],
+                  "system": "http://dips.no/fhir/namingsystem/communication-type",
+                  "code": "HENV",
+                  "display": "Henvisning"
+                }
+              ]
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHealthcarePartyDepartment",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afa22",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:1.3.6.1.4.1.9038.70.3",
+                "value": "22"
+              }
+            }
+          },
+          {
+            "url": "http://dips.no/fhir/StructureDefinition/R4/DIPSPractitionerRoleHospital",
+            "valueReference": {
+              "reference": "urn:uuid:Organization-afm1",
+              "identifier": {
+                "use": "official",
+                "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+                "value": "970948139"
+              }
+            }
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51",
+            "value": "TDZAL1"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:1.3.6.1.4.1.9038.51.1",
+            "value": "42"
+          },
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12525651"
+          }
+        ],
+        "active": true,
+        "practitioner": {
+          "reference": "urn:uuid:Practitioner-stf69",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12525651"
+          }
+        },
+        "organization": {
+          "reference": "urn:uuid:Organization-aks1",
+          "identifier": {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948139"
+          },
+          "display": "Testsykehuset Hf"
+        },
+        "code": [
+          {
+            "coding": [
+              {
+                "system": "urn:oid:1.3.6.1.4.1.9038.52.1012",
+                "code": "1"
+              },
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/practitioner-role",
+                "code": "1",
+                "display": "Doctor"
+              }
+            ],
+            "text": "Overlege"
+          }
+        ],
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "75505000",
+            "use": "work"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-aks1000004",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "aks1000004",
+        "active": true,
+        "name": "Helse Nord",
+        "type": [
+          {
+            "text": "Regionalt helseforetak"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-afm1",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "afm1",
+        "active": true,
+        "name": "Testsykehuset Hf (Hospital root)",
+        "identifier": [
+          {
+            "system": "urn:oid:2.16.578.1.12.4.1.4.101",
+            "value": "970948139"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-afa22",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "afa22",
+        "active": true,
+        "name": "Medisinsk poliklinikk",
+        "partOf": {
+          "reference": "urn:uuid:Organization-aks1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Organization-afa25",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "afa25",
+        "active": true,
+        "name": "Medisinsk sengepost",
+        "partOf": {
+          "reference": "urn:uuid:Organization-aks1"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Practitioner-stf173",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "stf173",
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12163333"
+          }
+        ],
+        "name": [
+          {
+            "family": "ASSLEGE (TESTPLAN FOR BAS)",
+            "given": [
+              "BERIT"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Practitioner-stf140",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "stf140",
+        "name": [
+          {
+            "family": "SYKEPLEIER (TESTPLAN BEHANDLINGSPLAN)",
+            "given": [
+              "JONAS"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Practitioner-stf69",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "stf69",
+        "identifier": [
+          {
+            "use": "official",
+            "system": "urn:oid:2.16.578.1.12.4.1.4.4",
+            "value": "12525651"
+          }
+        ],
+        "name": [
+          {
+            "family": "USER2534",
+            "given": [
+              "TEST2534"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ServiceRequest-sr-htn-001",
+      "resource": {
+        "resourceType": "ServiceRequest",
+        "id": "sr-htn-001",
+        "status": "active",
+        "intent": "order",
+        "priority": "routine",
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "314006",
+              "display": "Referral to hypertension clinic"
+            }
+          ],
+          "text": "Henvisning til medisinsk poliklinikk for utredning/justering av blodtrykksbehandling"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "authoredOn": "2025-12-15T10:48:56.241457Z",
+        "requester": {
+          "reference": "urn:uuid:Organization-aks1000155",
+          "display": "Hamarøy Legekontor"
+        },
+        "performer": [
+          {
+            "reference": "urn:uuid:Organization-aks1",
+            "display": "Testsykehuset Hf"
+          }
+        ],
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10",
+                "display": "Essensiell (primær) hypertensjon"
+              }
+            ],
+            "text": "Dårlig kontrollert hypertensjon til tross for behandling"
+          }
+        ],
+        "supportingInfo": [
+          {
+            "reference": "urn:uuid:DocumentReference-docref-referral-001"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:EpisodeOfCare-eoc-htn-2025",
+      "resource": {
+        "resourceType": "EpisodeOfCare",
+        "id": "eoc-htn-2025",
+        "status": "active",
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/episodeofcare-type",
+                "code": "hacc",
+                "display": "Home and Community Care"
+              }
+            ],
+            "text": "Poliklinisk oppfølging for hypertensjon"
+          }
+        ],
+        "patient": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "period": {
+          "start": "2025-12-15T10:48:56.241457Z"
+        },
+        "careManager": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "urn:uuid:Condition-cond-htn"
+            },
+            "rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Encounter-enc-htn-001",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-htn-001",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "185349003",
+                "display": "Encounter for medication review"
+              }
+            ],
+            "text": "Ny pasient-konsultasjon hypertensjon"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "episodeOfCare": [
+          {
+            "reference": "urn:uuid:EpisodeOfCare-eoc-htn-2025"
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "participant": [
+          {
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
+                    "code": "PPRF",
+                    "display": "primary performer"
+                  }
+                ]
+              }
+            ],
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          },
+          {
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/v3-ParticipationType",
+                    "code": "ATND",
+                    "display": "attender"
+                  }
+                ]
+              }
+            ],
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-01-15T10:50:09.133795Z",
+          "end": "2026-01-15T13:50:10.244305Z"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10",
+                "display": "Essensiell (primær) hypertensjon"
+              }
+            ]
+          }
+        ],
+        "basedOn": [
+          {
+            "reference": "urn:uuid:ServiceRequest-sr-htn-001"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Encounter-enc-htn-002",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-htn-002",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Kontroll / labgjennomgang"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "episodeOfCare": [
+          {
+            "reference": "urn:uuid:EpisodeOfCare-eoc-htn-2025"
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb85"
+            }
+          },
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-01-19T11:50:11.557820Z",
+          "end": "2026-01-19T12:50:11.557820Z"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10",
+                "display": "Essensiell (primær) hypertensjon"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Encounter-enc-htn-003",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-htn-003",
+        "status": "in-progress",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Oppfølging blodtrykk / bivirkninger"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "episodeOfCare": [
+          {
+            "reference": "urn:uuid:EpisodeOfCare-eoc-htn-2025"
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          },
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-01-29T08:50:12.545756Z"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10",
+                "display": "Essensiell (primær) hypertensjon"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Condition-cond-htn",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-htn",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "I10",
+              "display": "Essensiell (primær) hypertensjon"
+            }
+          ],
+          "text": "Hypertensjon"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "onsetDateTime": "2025-12-15T10:48:56.241457Z",
+        "recordedDate": "2026-01-15T10:50:09.133795Z",
+        "asserter": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Condition-cond-t2dm",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-t2dm",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "E11.9",
+              "display": "Diabetes mellitus type 2 uten komplikasjon"
+            }
+          ],
+          "text": "Diabetes type 2"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "onsetDateTime": "2015-06-01",
+        "recordedDate": "2026-01-15T10:50:09.133795Z",
+        "asserter": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Condition-cond-ckd",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "cond-ckd",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "problem-list-item"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://hl7.org/fhir/sid/icd-10",
+              "code": "N18.9",
+              "display": "Kronisk nyresykdom, uspesifisert"
+            }
+          ],
+          "text": "Kronisk nyresykdom"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "onsetDateTime": "2021-01-10",
+        "recordedDate": "2026-01-15T10:50:09.133795Z",
+        "asserter": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-referral-001",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-referral-001",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "57133-1",
+              "display": "Referral note"
+            }
+          ],
+          "text": "Henvisning"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2025-12-15T10:48:56.241457Z",
+        "author": [
+          {
+            "reference": "urn:uuid:Organization-aks1000155",
+            "display": "Hamarøy Legekontor"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Henvisning - hypertensjon (syntetisk)",
+              "creation": "2025-12-15T10:48:56.241457Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-bp",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-bp",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel with all children optional"
+            }
+          ],
+          "text": "Blodtrykk"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T11:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6",
+                  "display": "Systolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 172,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4",
+                  "display": "Diastolic blood pressure"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 96,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-hr",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-hr",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Puls"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T11:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "valueQuantity": {
+          "value": 78,
+          "unit": "beats/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-weight",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-weight",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ],
+          "text": "Vekt"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T11:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "valueQuantity": {
+          "value": 86.4,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-creat",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-creat",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Kreatinin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T12:00:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 124,
+          "unit": "µmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "umol/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-egfr",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-egfr",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "62238-1",
+              "display": "Glomerular filtration rate/1.73 sq M.predicted"
+            }
+          ],
+          "text": "eGFR"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T12:00:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 52,
+          "unit": "mL/min/1.73m2",
+          "system": "http://unitsofmeasure.org",
+          "code": "mL/min/{1.73_m2}"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "L",
+                "display": "Low"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc1-hba1c",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc1-hba1c",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
+          "text": "HbA1c"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T12:00:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 57,
+          "unit": "mmol/mol",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/mol"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H",
+                "display": "High"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc2-bp",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc2-bp",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ],
+          "text": "Blodtrykk"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "effectiveDateTime": "2026-01-19T12:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 158,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 88,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc2-k",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc2-k",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2823-3",
+              "display": "Potassium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Kalium"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "effectiveDateTime": "2026-01-19T11:55:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 4.8,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc2-na",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc2-na",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2951-2",
+              "display": "Sodium [Moles/volume] in Serum or Plasma"
+            }
+          ],
+          "text": "Natrium"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "effectiveDateTime": "2026-01-19T11:55:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 139,
+          "unit": "mmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "mmol/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc2-uacr",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc2-uacr",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "9318-7",
+              "display": "Albumin/Creatinine [Mass Ratio] in Urine"
+            }
+          ],
+          "text": "Albumin/kreatinin-ratio (UACR)"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "effectiveDateTime": "2026-01-19T11:45:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 10.2,
+          "unit": "mg/mmol",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/mmol"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "H"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc3-bp",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc3-bp",
+        "status": "preliminary",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "85354-9",
+              "display": "Blood pressure panel"
+            }
+          ],
+          "text": "Blodtrykk"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "effectiveDateTime": "2026-01-29T09:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "component": [
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8480-6"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 146,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          },
+          {
+            "code": {
+              "coding": [
+                {
+                  "system": "http://loinc.org",
+                  "code": "8462-4"
+                }
+              ]
+            },
+            "valueQuantity": {
+              "value": 82,
+              "unit": "mmHg",
+              "system": "http://unitsofmeasure.org",
+              "code": "mm[Hg]"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc3-hr",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc3-hr",
+        "status": "preliminary",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8867-4",
+              "display": "Heart rate"
+            }
+          ],
+          "text": "Puls"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "effectiveDateTime": "2026-01-29T09:05:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "valueQuantity": {
+          "value": 72,
+          "unit": "beats/min",
+          "system": "http://unitsofmeasure.org",
+          "code": "/min"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Observation-obs-enc3-creat",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "obs-enc3-creat",
+        "status": "preliminary",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine"
+            }
+          ],
+          "text": "Kreatinin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "effectiveDateTime": "2026-01-29T10:30:00Z",
+        "performer": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "valueQuantity": {
+          "value": 118,
+          "unit": "µmol/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "umol/L"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc1-ecg",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc1-ecg",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "103693007",
+              "display": "Diagnostic procedure"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "29303009",
+              "display": "Electrocardiographic procedure"
+            }
+          ],
+          "text": "12-avlednings EKG"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "performedDateTime": "2026-01-15T11:20:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ],
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc1-medrec",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc1-medrec",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "410606002",
+              "display": "Medication review"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "762004",
+              "display": "Medication review"
+            }
+          ],
+          "text": "Legemiddelgjennomgang"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "performedDateTime": "2026-01-15T12:10:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc1-education",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc1-education",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "311401005",
+              "display": "Patient education"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "61310001",
+              "display": "Nutrition education"
+            }
+          ],
+          "text": "Råd om kost/salt, fysisk aktivitet og hjemmemåling av BT"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "performedDateTime": "2026-01-15T12:30:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc2-labs",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc2-labs",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "108252007",
+              "display": "Laboratory procedure"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "396550006",
+              "display": "Blood specimen collection"
+            }
+          ],
+          "text": "Blodprøver (elektrolytter, nyrestatus)"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "performedDateTime": "2026-01-19T11:40:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc2-urine",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc2-urine",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "108252007",
+              "display": "Laboratory procedure"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "396594003",
+              "display": "Urine specimen collection"
+            }
+          ],
+          "text": "Urinprøve (UACR)"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "performedDateTime": "2026-01-19T11:35:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc2-bt-assessment",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc2-bt-assessment",
+        "status": "completed",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "386053000",
+              "display": "Evaluation procedure"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "25188001",
+              "display": "Blood pressure taking"
+            }
+          ],
+          "text": "Blodtrykkskontroll, vurdering av behandlingsrespons"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "performedDateTime": "2026-01-19T12:10:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb85"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Procedure-proc-enc3-medadj",
+      "resource": {
+        "resourceType": "Procedure",
+        "id": "proc-enc3-medadj",
+        "status": "in-progress",
+        "category": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "277132007",
+              "display": "Therapeutic procedure"
+            }
+          ]
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "18286008",
+              "display": "Drug therapy"
+            }
+          ],
+          "text": "Justering av antihypertensiv behandling"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "performedDateTime": "2026-01-29T10:45:00Z",
+        "performer": [
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-amlodipine",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-amlodipine",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "C08CA01",
+              "display": "Amlodipine"
+            }
+          ],
+          "text": "Amlodipin 5 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-losartan",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-losartan",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "C09CA01",
+              "display": "Losartan"
+            }
+          ],
+          "text": "Losartan 50 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-hctz",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-hctz",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "C03AA03",
+              "display": "Hydrochlorothiazide"
+            }
+          ],
+          "text": "Hydroklortiazid 12.5 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-metformin",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-metformin",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "A10BA02",
+              "display": "Metformin"
+            }
+          ],
+          "text": "Metformin 500 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-atorvastatin",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-atorvastatin",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "C10AA05",
+              "display": "Atorvastatin"
+            }
+          ],
+          "text": "Atorvastatin 20 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-acetylsalicylic",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-acetylsalicylic",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "B01AC06",
+              "display": "Acetylsalicylic acid"
+            }
+          ],
+          "text": "Acetylsalisylsyre 75 mg tablett"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Medication-med-vitd",
+      "resource": {
+        "resourceType": "Medication",
+        "id": "med-vitd",
+        "code": {
+          "coding": [
+            {
+              "system": "http://www.whocc.no/atc",
+              "code": "A11CC05",
+              "display": "Colecalciferol"
+            }
+          ],
+          "text": "Vitamin D (kolekalsiferol) 20 µg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-amlodipine",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-amlodipine",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-amlodipine"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett daglig",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-losartan",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-losartan",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-losartan"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett morgen",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-hctz",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-hctz",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-hctz"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett morgen",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-metformin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-metformin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-metformin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett x 2 daglig med mat",
+            "timing": {
+              "repeat": {
+                "frequency": 2,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-atorvastatin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-atorvastatin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett kveld",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc1-asa",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc1-asa",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-acetylsalicylic"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "authoredOn": "2026-01-15T12:40:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett daglig",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-amlodipine-up",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-amlodipine-up",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-amlodipine"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Øk til 10 mg daglig (2 x 5 mg)",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-losartan",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-losartan",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-losartan"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 50 mg x 1",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-hctz",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-hctz",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-hctz"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 12.5 mg morgen",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-metformin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-metformin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-metformin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 500 mg x 2",
+            "timing": {
+              "repeat": {
+                "frequency": 2,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-atorvastatin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-atorvastatin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 20 mg kveld",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc2-vitd",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc2-vitd",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-vitd"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-002"
+        },
+        "authoredOn": "2026-01-19T12:30:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb85"
+        },
+        "dosageInstruction": [
+          {
+            "text": "1 tablett daglig",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-amlodipine",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-amlodipine",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-amlodipine"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 10 mg daglig",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-losartan-up",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-losartan-up",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-losartan"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Øk til 100 mg daglig (2 x 50 mg)",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-hctz",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-hctz",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-hctz"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 12.5 mg morgen",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-metformin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-metformin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-metformin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 500 mg x 2",
+            "timing": {
+              "repeat": {
+                "frequency": 2,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-atorvastatin",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-atorvastatin"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 20 mg kveld",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:MedicationRequest-mr-enc3-asa",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-enc3-asa",
+        "status": "active",
+        "intent": "order",
+        "medicationReference": {
+          "reference": "urn:uuid:Medication-med-acetylsalicylic"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        },
+        "authoredOn": "2026-01-29T10:55:00Z",
+        "requester": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Fortsett 75 mg daglig",
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc1-assessment",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc1-assessment",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "51848-0",
+              "display": "Assessment note"
+            }
+          ],
+          "text": "Lege vurdering / pasientvurdering"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-15T12:55:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb42"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-001"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Pasientvurdering (syntetisk, uten tekst)",
+              "creation": "2026-01-15T12:55:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc1-nurse",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc1-nurse",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34746-8",
+              "display": "Nursing note"
+            }
+          ],
+          "text": "Sykepleienotat"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-15T11:30:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-001"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Sykepleienotat (syntetisk, uten tekst)",
+              "creation": "2026-01-15T11:30:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc2-doctor",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc2-doctor",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Lege notat - kontroll"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-19T12:40:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb85"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-002"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Kontrollnotat (syntetisk, uten tekst)",
+              "creation": "2026-01-19T12:40:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc2-nurse",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc2-nurse",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34746-8",
+              "display": "Nursing note"
+            }
+          ],
+          "text": "Sykepleienotat - prøvetaking"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-19T11:50:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-002"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Sykepleienotat (syntetisk, uten tekst)",
+              "creation": "2026-01-19T11:50:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc3-doctor",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc3-doctor",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Lege notat - oppfølging"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-29T11:20:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb42"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-003"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Oppfølgingsnotat (syntetisk, uten tekst)",
+              "creation": "2026-01-29T11:20:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-enc3-nurse",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-enc3-nurse",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "34746-8",
+              "display": "Nursing note"
+            }
+          ],
+          "text": "Sykepleienotat - vitale"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-29T09:15:00Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-003"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Sykepleienotat (syntetisk, uten tekst)",
+              "creation": "2026-01-29T09:15:00Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Appointment-appt-htn-followup-1",
+      "resource": {
+        "resourceType": "Appointment",
+        "id": "appt-htn-followup-1",
+        "status": "booked",
+        "serviceType": [
+          {
+            "text": "Medisinsk poliklinikk - hypertensjon"
+          }
+        ],
+        "appointmentType": {
+          "text": "Kontroll"
+        },
+        "description": "Oppfølging blodtrykk og nyrestatus, vurdering av doseendringer",
+        "start": "2026-02-28T14:52:22.813144Z",
+        "end": "2026-02-28T15:22:22.813144Z",
+        "created": "2026-01-29T11:25:00Z",
+        "participant": [
+          {
+            "actor": {
+              "reference": "urn:uuid:Patient-cdp75"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            },
+            "status": "accepted"
+          },
+          {
+            "actor": {
+              "reference": "urn:uuid:Organization-aks1"
+            },
+            "status": "accepted"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:CarePlan-cp-htn-1",
+      "resource": {
+        "resourceType": "CarePlan",
+        "id": "cp-htn-1",
+        "status": "active",
+        "intent": "plan",
+        "title": "Behandlingsplan hypertensjon",
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "period": {
+          "start": "2026-01-15T12:55:00Z"
+        },
+        "careTeam": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb42"
+          },
+          {
+            "reference": "urn:uuid:PractitionerRole-agb63"
+          }
+        ],
+        "addresses": [
+          {
+            "reference": "urn:uuid:Condition-cond-htn"
+          },
+          {
+            "reference": "urn:uuid:Condition-cond-ckd"
+          },
+          {
+            "reference": "urn:uuid:Condition-cond-t2dm"
+          }
+        ],
+        "activity": [
+          {
+            "detail": {
+              "kind": "ServiceRequest",
+              "status": "in-progress",
+              "code": {
+                "text": "Hjemmemåling av blodtrykk i 7 dager"
+              },
+              "description": "Måle BT morgen/kveld, føre logg, ta med til neste kontroll"
+            }
+          },
+          {
+            "detail": {
+              "kind": "Appointment",
+              "status": "scheduled",
+              "code": {
+                "text": "Kontrolltime"
+              },
+              "scheduledString": "2026-02-28"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:CareTeam-ct-htn-1",
+      "resource": {
+        "resourceType": "CareTeam",
+        "id": "ct-htn-1",
+        "status": "active",
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "managingOrganization": [
+          {
+            "reference": "urn:uuid:Organization-aks1"
+          }
+        ],
+        "participant": [
+          {
+            "role": [
+              {
+                "text": "Ansvarlig overlege"
+              }
+            ],
+            "member": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          },
+          {
+            "role": [
+              {
+                "text": "Sykepleier"
+              }
+            ],
+            "member": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          },
+          {
+            "role": [
+              {
+                "text": "Assistentlege"
+              }
+            ],
+            "member": {
+              "reference": "urn:uuid:PractitionerRole-agb85"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ClinicalImpression-ci-enc1",
+      "resource": {
+        "resourceType": "ClinicalImpression",
+        "id": "ci-enc1",
+        "status": "completed",
+        "description": "Vurdering ved ny pasient-konsultasjon for hypertensjon",
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "effectiveDateTime": "2026-01-15T12:55:00Z",
+        "assessor": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "problem": [
+          {
+            "reference": "urn:uuid:Condition-cond-htn"
+          },
+          {
+            "reference": "urn:uuid:Condition-cond-ckd"
+          },
+          {
+            "reference": "urn:uuid:Condition-cond-t2dm"
+          }
+        ],
+        "summary": "Sannsynlig essensiell hypertensjon med utilfredsstillende kontroll. Samtidig CKD og DM2. Plan: intensivere behandling og kontrollere elektrolytter/nyrestatus."
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:RiskAssessment-ra-cv-1",
+      "resource": {
+        "resourceType": "RiskAssessment",
+        "id": "ra-cv-1",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-001"
+        },
+        "occurrenceDateTime": "2026-01-15T12:55:00Z",
+        "condition": {
+          "reference": "urn:uuid:Condition-cond-htn"
+        },
+        "performer": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "method": {
+          "text": "Klinisk vurdering (alder, DM2, BT, CKD)"
+        },
+        "prediction": [
+          {
+            "outcome": {
+              "text": "Økt kardiovaskulær risiko"
+            },
+            "probabilityCodeableConcept": {
+              "text": "Høy"
+            },
+            "rationale": "Høy alder, hypertensjon, diabetes type 2 og redusert eGFR."
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:AllergyIntolerance-ai-1",
+      "resource": {
+        "resourceType": "AllergyIntolerance",
+        "id": "ai-1",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed"
+            }
+          ]
+        },
+        "type": "allergy",
+        "category": [
+          "medication"
+        ],
+        "criticality": "low",
+        "code": {
+          "text": "Ingen kjente legemiddelallergier"
+        },
+        "patient": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "recordedDate": "2026-01-15T10:55:00Z"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Encounter-enc-htn-003-discharge",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "enc-htn-003-discharge",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "type": [
+          {
+            "text": "Avslutning poliklinisk kontroll"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "episodeOfCare": [
+          {
+            "reference": "urn:uuid:EpisodeOfCare-eoc-htn-2025"
+          }
+        ],
+        "serviceProvider": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "participant": [
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb42"
+            }
+          },
+          {
+            "individual": {
+              "reference": "urn:uuid:PractitionerRole-agb63"
+            }
+          }
+        ],
+        "period": {
+          "start": "2026-01-29T08:50:12.545756Z",
+          "end": "2026-01-29T12:50:13.588013Z"
+        },
+        "reasonCode": [
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/sid/icd-10",
+                "code": "I10"
+              }
+            ]
+          }
+        ],
+        "partOf": {
+          "reference": "urn:uuid:Encounter-enc-htn-003"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:DocumentReference-docref-discharge-001",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "docref-discharge-001",
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "18842-5",
+              "display": "Discharge summary"
+            }
+          ],
+          "text": "Epikrise / avslutningsnotat"
+        },
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "date": "2026-01-29T12:50:13.588013Z",
+        "author": [
+          {
+            "reference": "urn:uuid:PractitionerRole-agb42"
+          }
+        ],
+        "custodian": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "context": {
+          "encounter": [
+            {
+              "reference": "urn:uuid:Encounter-enc-htn-003-discharge"
+            }
+          ]
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Epikrise (syntetisk, uten tekst)",
+              "creation": "2026-01-29T12:50:13.588013Z"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:Communication-comm-to-gp-1",
+      "resource": {
+        "resourceType": "Communication",
+        "id": "comm-to-gp-1",
+        "status": "completed",
+        "category": [
+          {
+            "text": "Epikrise sendt til fastlege"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "encounter": {
+          "reference": "urn:uuid:Encounter-enc-htn-003-discharge"
+        },
+        "sent": "2026-01-29T13:10:00Z",
+        "sender": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "recipient": [
+          {
+            "reference": "urn:uuid:Organization-aks1000155"
+          }
+        ],
+        "payload": [
+          {
+            "contentReference": {
+              "reference": "urn:uuid:DocumentReference-docref-discharge-001"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:EpisodeOfCare-eoc-htn-2025-close",
+      "resource": {
+        "resourceType": "EpisodeOfCare",
+        "id": "eoc-htn-2025-close",
+        "status": "finished",
+        "patient": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "period": {
+          "start": "2025-12-15T10:48:56.241457Z",
+          "end": "2026-01-29T12:50:13.588013Z"
+        },
+        "careManager": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "urn:uuid:Condition-cond-htn"
+            },
+            "rank": 1
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:EpisodeOfCare-eoc-htn-2025",
+      "resource": {
+        "resourceType": "EpisodeOfCare",
+        "id": "eoc-htn-2025",
+        "status": "finished",
+        "type": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/episodeofcare-type",
+                "code": "hacc",
+                "display": "Home and Community Care"
+              }
+            ],
+            "text": "Poliklinisk oppfølging for hypertensjon"
+          }
+        ],
+        "patient": {
+          "reference": "urn:uuid:Patient-cdp75"
+        },
+        "managingOrganization": {
+          "reference": "urn:uuid:Organization-aks1"
+        },
+        "period": {
+          "start": "2025-12-15T10:48:56.241457Z",
+          "end": "2026-01-29T12:50:13.588013Z"
+        },
+        "careManager": {
+          "reference": "urn:uuid:PractitionerRole-agb42"
+        },
+        "diagnosis": [
+          {
+            "condition": {
+              "reference": "urn:uuid:Condition-cond-htn"
+            },
+            "rank": 1
+          }
+        ]
+      }
+    }
+  ]
+}
